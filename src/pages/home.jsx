@@ -101,7 +101,7 @@ export default function Home() {
                     {brands.map((item, index) => (
                         <label key={index} className="brand">
                             <input type="checkbox" />
-                            {item}
+                            {item.name}
                         </label>
                     ))}
 
