@@ -6,7 +6,7 @@ const products = [
         price: 36.99,
         oldPrice: 48.56,
         image: "/images/cucumber.svg",
-        category: 1,
+        category_id: 1,
         farm: true,
         bio: false,
         popularity: 85
@@ -18,7 +18,7 @@ const products = [
         price: 12.5,
         oldPrice: 18.0,
         image: "/images/carrot.svg",
-        category: 1,
+        category_id: 1,
         farm: false,
         bio: true,
         popularity: 72
@@ -30,7 +30,7 @@ const products = [
         price: 8.99,
         oldPrice: 12.0,
         image: "/images/tomato.svg",
-        category: 1,
+        category_id: 1,
         farm: true,
         bio: true,
         popularity: 90
@@ -42,7 +42,7 @@ const products = [
         price: 15.99,
         oldPrice: 20.0,
         image: "/images/grapes.svg",
-        category: 2,
+        category_id: 2,
         farm: false,
         bio: false,
         popularity: 60
@@ -54,7 +54,7 @@ const products = [
         price: 22.0,
         oldPrice: 30.0,
         image: "/images/watermelon.svg",
-        category: 2,
+        category_id: 2,
         farm: true,
         bio: false,
         popularity: 95
@@ -66,9 +66,7 @@ const products = [
         price: 5.5,
         oldPrice: 8.0,
         image: "/images/cucumber.svg",
-        category: 1,
-        farm: false,
-        bio: false,
+        category_id: 1,
         popularity: 40
     }
 ];

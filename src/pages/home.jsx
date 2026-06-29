@@ -13,7 +13,7 @@ export default function Home() {
         let list = products.slice();
 
         if (selectedCategory) {
-            list = list.filter((p) => p.category === selectedCategory);
+            list = list.filter((p) => p.category_id === selectedCategory);
         }
 
         if (activeTop === "Farm") {
