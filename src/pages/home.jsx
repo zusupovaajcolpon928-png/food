@@ -86,9 +86,9 @@ export default function Home() {
 
                     {categories.map((item, index) => (
                         <div
-                            className={`side-item ${selectedCategory === item.name ? "selected" : ""}`}
+                            className={`side-item ${selectedCategory === index + 1 ? "selected" : ""}`}
                             key={index}
-                            onClick={() => setSelectedCategory(item.name)}
+                            onClick={() => setSelectedCategory(index + 1)}
                             style={{ cursor: "pointer" }}
                         >
                             <span>{item.name}</span>
